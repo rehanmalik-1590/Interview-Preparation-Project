@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Visualizer - Interactive Learning Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS will be embedded here for single file deployment */
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h1>DSA <span class="gradient-text">VISUALIZER</span></h1>
+                <p class="tagline">Learn Data Structures & Algorithms Visually</p>
+            </div>
+            
+            <!-- ADD THIS SECTION HERE -->
+            <div class="header-links">
+                <a href="oop/oop.html" class="header-link">
+                    <i class="fas fa-object-group"></i>
+                    <span>OOPS</span>
+                </a>
+                <a href="databases/index.html" class="header-link">
+                    <i class="fas fa-database"></i>
+                    <span>Databases</span>
+                </a>
+                <a href="data-science/index.html" class="header-link">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Data Science</span>
+                </a>
+            </div>
+            
+            <div class="theme-toggle">
+                <button id="themeBtn">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search DSA Topic...">
+                    <i class="fas fa-search"></i>
+                </div>
+                
+                <div class="sidebar-categories">
+                    <!-- Data Structures -->
+                    <div class="category">
+                        <h3 class="category-title" onclick="toggleCategory('ds')">
+                            <i class="fas fa-database"></i> Data Structures
+                            <i class="fas fa-chevron-down"></i>
+                        </h3>
+                        <div class="category-content" id="ds-category">
+                            <button class="nav-btn" onclick="loadComponent('array')">
+                                <i class="fas fa-th"></i> Array
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('linkedlist')">
+                                <i class="fas fa-link"></i> Linked List
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('stack')">
+                                <i class="fas fa-layer-group"></i> Stack
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('queue')">
+                                <i class="fas fa-stream"></i> Queue
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('tree')">
+                                <i class="fas fa-sitemap"></i> Tree
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('graph')">
+                                <i class="fas fa-project-diagram"></i> Graph
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('hashtable')">
+                                <i class="fas fa-hashtag"></i> Hash Table
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Algorithms -->
+                    <div class="category">
+                        <h3 class="category-title" onclick="toggleCategory('algo')">
+                            <i class="fas fa-code"></i> Algorithms
+                            <i class="fas fa-chevron-down"></i>
+                        </h3>
+                        <div class="category-content" id="algo-category">
+                            <button class="nav-btn" onclick="loadComponent('sorting')">
+                                <i class="fas fa-sort-amount-down"></i> Sorting
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('searching')">
+                                <i class="fas fa-search"></i> Searching
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('dp')">
+                                <i class="fas fa-cogs"></i> Dynamic Programming
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('greedy')">
+                                <i class="fas fa-gem"></i> Greedy
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('recursion')">
+                                <i class="fas fa-infinity"></i> Recursion
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Complexity Analysis -->
+                    <div class="category">
+                        <h3 class="category-title" onclick="toggleCategory('complexity')">
+                            <i class="fas fa-chart-line"></i> Complexity
+                            <i class="fas fa-chevron-down"></i>
+                        </h3>
+                        <div class="category-content" id="complexity-category">
+                            <button class="nav-btn" onclick="loadComponent('bigo')">
+                                <i class="fas fa-running"></i> Big-O Visualizer
+                            </button>
+                            <button class="nav-btn" onclick="loadComponent('comparison')">
+                                <i class="fas fa-balance-scale"></i> Algorithm Comparison
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Visualization Area -->
+            <section class="visualization-area">
+                <!-- Component Info Panel -->
+                <div class="info-panel">
+                    <h2 id="component-title">DSA Visualizer</h2>
+                    <p id="component-description">Interactive platform to visualize Data Structures and Algorithms with animations. Select a component to begin.</p>
+                    
+                    <div class="complexity-display">
+                        <div class="complexity-card">
+                            <h4><i class="fas fa-clock"></i> Time Complexity</h4>
+                            <div class="complexity-value" id="time-complexity">O(1)</div>
+                        </div>
+                        <div class="complexity-card">
+                            <h4><i class="fas fa-memory"></i> Space Complexity</h4>
+                            <div class="complexity-value" id="space-complexity">O(1)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Animation Canvas -->
+                <div class="animation-canvas" id="animationCanvas">
+                    <div class="canvas-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p>Select a DSA component to start visualization</p>
+                    </div>
+                </div>
+
+                <!-- Controls Panel -->
+                <div class="controls-panel">
+                    <div class="speed-control">
+                        <label>Speed:</label>
+                        <input type="range" id="speedSlider" min="1" max="10" value="5">
+                        <span id="speedValue">5x</span>
+                    </div>
+                    
+                    <div class="control-buttons">
+                        <button id="playBtn" class="control-btn">
+                            <i class="fas fa-play"></i> Play
+                        </button>
+                        <button id="pauseBtn" class="control-btn" disabled>
+                            <i class="fas fa-pause"></i> Pause
+                        </button>
+                        <button id="resetBtn" class="control-btn">
+                            <i class="fas fa-redo"></i> Reset
+                        </button>
+                        <button id="stepBtn" class="control-btn">
+                            <i class="fas fa-step-forward"></i> Step
+                        </button>
+                    </div>
+
+                    <div class="data-control">
+                        <label>Data Size:</label>
+                        <input type="range" id="sizeSlider" min="5" max="20" value="10">
+                        <span id="sizeValue">10</span>
+                        <button id="randomizeBtn" class="control-btn small">
+                            <i class="fas fa-random"></i> Randomize
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Algorithm Specific Controls -->
+                <div class="algorithm-controls" id="algorithmControls">
+                    <!-- Dynamic controls will be injected here -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Explanation Panel -->
+        <div id="explanationPanel" class="explanation-panel">
+            <div class="explanation-header">
+                <h3><i class="fas fa-info-circle"></i> How It Works</h3>
+                <button id="closeExplanation" class="close-btn">&times;</button>
+            </div>
+            <div class="explanation-content" id="explanationContent">
+                Select a DSA component to see detailed explanation and visualization.
+            </div>
+            <div class="real-world-example" id="realWorldExample"></div>
+            <div class="use-cases" id="useCases"></div>
+            <div class="step-by-step" id="stepByStep"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>DSA Visualizer © 2024 | Interactive Learning Platform</p>
+                <div class="footer-links">
+                    <a href="#" id="aboutBtn">About</a>
+                    <a href="#" id="helpBtn">Help</a>
+                    <a href="#" id="settingsBtn">Settings</a>
+                    <a href="#" id="quickStartBtn">Quick Start</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Master Data Structures & Algorithms through Visual Learning</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modals -->
+    <div id="aboutModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeAbout">&times;</span>
+            <h2>About DSA Visualizer</h2>
+            <p>An interactive platform to visualize Data Structures and Algorithms with beautiful animations and real-time complexity analysis.</p>
+            
+            <div class="feature-list">
+                <h3><i class="fas fa-star"></i> Key Features:</h3>
+                <ul>
+                    <li><i class="fas fa-play-circle"></i> <strong>Interactive Animations</strong> - Visualize how algorithms work step-by-step</li>
+                    <li><i class="fas fa-chart-line"></i> <strong>Complexity Analysis</strong> - Real-time Big-O notation display</li>
+                    <li><i class="fas fa-list-ol"></i> <strong>Step-by-Step Guidance</strong> - Detailed explanations for each step</li>
+                    <li><i class="fas fa-globe"></i> <strong>Real-World Examples</strong> - Relate DSA concepts to everyday scenarios</li>
+                    <li><i class="fas fa-cogs"></i> <strong>Customizable Parameters</strong> - Adjust data size and animation speed</li>
+                    <li><i class="fas fa-lightbulb"></i> <strong>Use Cases</strong> - Learn where each DSA concept is applied</li>
+                </ul>
+            </div>
+            
+            <div class="learning-objectives">
+                <h3><i class="fas fa-graduation-cap"></i> Learning Objectives:</h3>
+                <p>Master Data Structures & Algorithms through visual learning. Understand time/space complexity, algorithm patterns, and practical applications.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="helpModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeHelp">&times;</span>
+            <h2>Interactive Learning Guide</h2>
+            
+            <div class="guide-step">
+                <h3><i class="fas fa-mouse-pointer"></i> Step 1: Select a DSA Topic</h3>
+                <p>Choose from Data Structures (Arrays, Linked Lists, Trees) or Algorithms (Sorting, Searching, Recursion) in the sidebar.</p>
+            </div>
+            
+            <div class="guide-step">
+                <h3><i class="fas fa-play"></i> Step 2: Choose Specific Algorithm</h3>
+                <p>Click on algorithm buttons (e.g., Bubble Sort, Binary Search) to see specific visualizations.</p>
+            </div>
+            
+            <div class="guide-step">
+                <h3><i class="fas fa-gamepad"></i> Step 3: Control Visualization</h3>
+                <p>Use Play/Pause/Step/Reset buttons to control the animation at your own pace.</p>
+                <div class="control-guide">
+                    <div class="control-item">
+                        <button class="control-btn small"><i class="fas fa-play"></i></button>
+                        <span>Play - Start continuous animation</span>
+                    </div>
+                    <div class="control-item">
+                        <button class="control-btn small"><i class="fas fa-pause"></i></button>
+                        <span>Pause - Stop animation</span>
+                    </div>
+                    <div class="control-item">
+                        <button class="control-btn small"><i class="fas fa-step-forward"></i></button>
+                        <span>Step - Move one step at a time</span>
+                    </div>
+                    <div class="control-item">
+                        <button class="control-btn small"><i class="fas fa-redo"></i></button>
+                        <span>Reset - Start from beginning</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="guide-step">
+                <h3><i class="fas fa-sliders-h"></i> Step 4: Adjust Settings</h3>
+                <p>Use sliders to change animation speed and data size. Click Randomize to generate new data.</p>
+            </div>
+            
+            <div class="guide-step">
+                <h3><i class="fas fa-book"></i> Step 5: Learn Concepts</h3>
+                <p>Read the explanations panel below the visualization. It shows:</p>
+                <ul>
+                    <li>Step-by-step algorithm process</li>
+                    <li>Real-world analogies</li>
+                    <li>Practical use cases</li>
+                    <li>Time and space complexity</li>
+                </ul>
+            </div>
+            
+            <div class="tip-section">
+                <h3><i class="fas fa-lightbulb"></i> Pro Tips:</h3>
+                <ul>
+                    <li>Use <strong>Step</strong> button to understand each algorithm iteration</li>
+                    <li>Compare different algorithms for the same problem</li>
+                    <li>Adjust data size to see how algorithms scale</li>
+                    <li>Read the real-world examples to build intuition</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

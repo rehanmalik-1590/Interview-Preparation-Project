@@ -1,0 +1,3254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OOP Master - Java Programming Concepts</title>
+    <link rel="stylesheet" href="oop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atom-one-dark.min.css">
+</head>
+<body>
+    <!-- Futuristic Header -->
+    <header class="ai-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <div class="hologram-logo">
+                    <div class="hologram-circle"></div>
+                    <div class="hologram-text">OOP</div>
+                </div>
+                <h1 class="title-glitch">Object-Oriented Programming<span class="glitch" data-text="Master">Master</span></h1>
+                <p class="subtitle">AI-Powered Learning Platform for Modern Developers</p>
+            </div>
+            
+            <div class="tech-indicators">
+                <div class="indicator active" data-tech="java">
+                    <i class="fab fa-java"></i>
+                    <span>Java</span>
+                </div>
+                <div class="indicator" data-tech="python">
+                    <i class="fab fa-python"></i>
+                    <span>Python</span>
+                </div>
+                <div class="indicator" data-tech="csharp">
+                    <i class="fas fa-copyright"></i>
+                    <span>C#</span>
+                </div>
+                <div class="indicator" data-tech="cpp">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>C++</span>
+                </div>
+                <div class="indicator" data-tech="dsa">
+                    <i class="fas fa-sitemap"></i>
+                    <span>DSA</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="cyber-nav">
+        <div class="nav-container">
+            <button class="mobile-menu-toggle cyber-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-target="java"><i class="fab fa-java"></i> Java</a></li>
+                <li><a href="#" class="nav-link" data-target="python"><i class="fab fa-python"></i> Python</a></li>
+                <li><a href="#" class="nav-link" data-target="csharp"><i class="fas fa-copyright"></i> C#</a></li>
+                <li><a href="#" class="nav-link" data-target="cpp"><i class="fas fa-plus-circle"></i> C++</a></li>
+                <li><a href="#" class="nav-link" data-target="animation"><i class="fas fa-film"></i> Animation</a></li>
+                <li><a href="#" class="nav-link" data-target="compiler"><i class="fas fa-cogs"></i> Compiler</a></li>
+                <li><a href="../index.html" class="nav-link" id="dsa-link"><i class="fas fa-sitemap"></i> DSA Home</a></li>
+            </ul>
+            
+            <div class="nav-controls">
+                <button class="cyber-btn" id="themeToggle">
+                    <i class="fas fa-palette"></i> Theme
+                </button>
+                <div class="ai-assistant">
+                    <div class="pulse-ring"></div>
+                    <i class="fas fa-robot"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Sidebar for Code Examples -->
+        <aside class="cyber-sidebar">
+            <div class="sidebar-header">
+                <h3><i class="fas fa-code"></i> Code Lab</h3>
+                <div class="connection-status">
+                    <div class="status-dot connected"></div>
+                    <span>Connected</span>
+                </div>
+            </div>
+            
+            <div class="sidebar-actions">
+                <button class="action-btn primary" id="oopConceptsBtn">
+                    <i class="fas fa-brain"></i>
+                    <span>OOP Concepts</span>
+                    <div class="btn-glow"></div>
+                </button>
+                
+                <button class="action-btn secondary" id="codeExamplesBtn">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>OOP Code Examples</span>
+                    <div class="btn-glow"></div>
+                </button>
+                
+                <button class="action-btn tertiary" id="javaInterviewBtn">
+                    <i class="fas fa-comments"></i>
+                    <span>OOP Interview Prep</span>
+                </button>
+            </div>
+            
+            <div class="quick-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h4>Learning Progress</h4>
+                        <p>92 Concepts Covered</p>
+                    </div>
+                    <div class="stat-progress">
+                        <div class="progress-bar" style="width: 95%"></div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Panel -->
+        <section class="content-panel">
+            <!-- OOP Concepts Content Section -->
+            <div class="content-section active" id="oop-concepts-content">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-brain"></i>
+                        Complete OOP Concepts Guide
+                        <span class="tech-tag">Step-by-Step</span>
+                    </h2>
+                    <div class="section-actions">
+                        <button class="cyber-btn small" id="startLearningBtn">
+                            <i class="fas fa-play"></i> Start Learning
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Learning Path Steps -->
+                <div class="learning-path">
+                    <!-- Step 1: Encapsulation -->
+                    <div class="path-step active">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3><i class="fas fa-shield-alt"></i> 1. Start with Encapsulation (Foundation)</h3>
+                            <p><strong>Why learn first?</strong> Encapsulation is the foundation of OOP. It teaches you how to protect data and create secure classes.</p>
+                            
+                            <div class="step-details">
+                                <h4><i class="fas fa-lightbulb"></i> Key Concepts:</h4>
+                                <ul>
+                                    <li>Private vs Public access modifiers</li>
+                                    <li>Getter and Setter methods</li>
+                                    <li>Data hiding principles</li>
+                                    <li>Class structure basics</li>
+                                </ul>
+                                
+                                <!-- NEW: Access Modifiers Detailed Explanation -->
+                                <div class="advanced-concept">
+                                    <h4><i class="fas fa-lock"></i> Access Modifiers in Java</h4>
+                                    <div class="comparison-table-container">
+                                        <table class="concept-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Access Modifier</th>
+                                                    <th>Class</th>
+                                                    <th>Package</th>
+                                                    <th>Subclass (Same Package)</th>
+                                                    <th>Subclass (Diff Package)</th>
+                                                    <th>World</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td><code>private</code></td>
+                                                    <td>✓</td>
+                                                    <td>✗</td>
+                                                    <td>✗</td>
+                                                    <td>✗</td>
+                                                    <td>✗</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><code>default</code> (no modifier)</td>
+                                                    <td>✓</td>
+                                                    <td>✓</td>
+                                                    <td>✗</td>
+                                                    <td>✗</td>
+                                                    <td>✗</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><code>protected</code></td>
+                                                    <td>✓</td>
+                                                    <td>✓</td>
+                                                    <td>✓</td>
+                                                    <td>✓</td>
+                                                    <td>✗</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><code>public</code></td>
+                                                    <td>✓</td>
+                                                    <td>✓</td>
+                                                    <td>✓</td>
+                                                    <td>✓</td>
+                                                    <td>✓</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    
+                                    <div class="code-preview">
+                                        <h5><i class="fas fa-code"></i> Access Modifiers Example:</h5>
+                                        <pre><code class="java">// Complete Access Modifiers Example
+package com.example.oop;
+
+public class BankAccount {
+    // Private - Only accessible within this class
+    private String accountNumber;
+    private double balance;
+    
+    // Protected - Accessible in package and subclasses
+    protected String accountType;
+    
+    // Default (Package-private) - Accessible in same package
+    String bankName = "MyBank";
+    
+    // Public - Accessible from anywhere
+    public String accountHolder;
+    
+    // Constructor
+    public BankAccount(String accountNumber, String accountHolder) {
+        this.accountNumber = accountNumber;
+        this.accountHolder = accountHolder;
+        this.balance = 0.0;
+        this.accountType = "Savings";
+    }
+    
+    // Getter methods (public access to private data)
+    public String getAccountNumber() {
+        return accountNumber;
+    }
+    
+    public double getBalance() {
+        return balance;
+    }
+    
+    // Setter methods with validation
+    public void deposit(double amount) {
+        if (amount > 0) {
+            balance += amount;
+            System.out.println("Deposited: $" + amount);
+        }
+    }
+    
+    public void withdraw(double amount) {
+        if (amount > 0 && amount <= balance) {
+            balance -= amount;
+            System.out.println("Withdrawn: $" + amount);
+        } else {
+            System.out.println("Insufficient balance!");
+        }
+    }
+    
+    // Protected method - can be overridden by subclasses
+    protected void applyInterest() {
+        balance += balance * 0.05; // 5% interest
+    }
+}
+
+// Subclass in same package
+class SavingsAccount extends BankAccount {
+    public SavingsAccount(String accountNumber, String accountHolder) {
+        super(accountNumber, accountHolder);
+        this.accountType = "Premium Savings"; // Can access protected
+    }
+    
+    @Override
+    protected void applyInterest() {
+        balance += balance * 0.07; // 7% for savings
+    }
+}
+
+// Usage example
+class TestAccess {
+    public static void main(String[] args) {
+        BankAccount account = new BankAccount("123456", "John Doe");
+        
+        // Can access public members
+        account.accountHolder = "Jane Doe";
+        
+        // Can call public methods
+        account.deposit(1000);
+        account.withdraw(500);
+        
+        // CANNOT access private members directly
+        // account.accountNumber = "999999"; // Compile error
+        // account.balance = 1000000; // Compile error
+        
+        // Can use getters
+        System.out.println("Balance: $" + account.getBalance());
+        System.out.println("Account: " + account.getAccountNumber());
+    }
+}</code></pre>
+                                    </div>
+                                </div>
+                                
+                                <h4><i class="fas fa-cube"></i> Real-World Examples:</h4>
+                                
+                                <div class="example-grid">
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-piggy-bank"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Bank ATM Machine</h5>
+                                            <p>You can't directly access cash vault. You use interface (card, PIN) to interact.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-prescription-bottle"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Medicine Capsule</h5>
+                                            <p>Medicine is protected inside capsule. You swallow capsule to get benefits.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-car"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Car Dashboard</h5>
+                                            <p>Complex engine components hidden. You interact with simple controls.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-mobile-alt"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Smartphone</h5>
+                                            <p>Circuit board encapsulated in case. You use touchscreen interface.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="code-preview">
+                                    <h4><i class="fas fa-code"></i> Practical Implementation:</h4>
+                                    <pre><code class="java">// Complete Encapsulation Example
+public class Employee {
+    // Private data - cannot be accessed directly
+    private String name;
+    private double salary;
+    private String employeeId;
+    private String department;  // New field
+    
+    // Constructor for initialization
+    public Employee(String name, double salary, String id, String department) {
+        this.name = name;
+        setSalary(salary);  // Use setter for validation
+        this.employeeId = id;
+        this.department = department;
+    }
+    
+    // Getter methods - controlled access
+    public String getName() {
+        return name;
+    }
+    
+    public double getSalary() {
+        return salary;
+    }
+    
+    public String getEmployeeId() {
+        return employeeId;
+    }
+    
+    public String getDepartment() {
+        return department;
+    }
+    
+    // Setter methods with validation
+    public void setSalary(double salary) {
+        if (salary >= 0) {
+            this.salary = salary;
+        } else {
+            System.out.println("Error: Salary cannot be negative!");
+        }
+    }
+    
+    public void setDepartment(String department) {
+        if (department != null && !department.trim().isEmpty()) {
+            this.department = department;
+        }
+    }
+    
+    // Business logic methods
+    public void applyBonus(double percentage) {
+        if (percentage > 0 && percentage <= 50) {
+            this.salary += this.salary * (percentage / 100);
+            System.out.println(name + " received " + percentage + "% bonus");
+        }
+    }
+    
+    // Display information
+    public void displayInfo() {
+        System.out.println("Employee: " + name);
+        System.out.println("ID: " + employeeId);
+        System.out.println("Department: " + department);
+        System.out.println("Salary: $" + salary);
+    }
+    
+    // Real-world problem: Employee Management System
+    public static void main(String[] args) {
+        // Creating employees
+        Employee emp1 = new Employee("Alice Smith", 50000, "EMP001", "Engineering");
+        Employee emp2 = new Employee("Bob Johnson", 60000, "EMP002", "Marketing");
+        
+        // Using getters
+        System.out.println("Employee 1 Department: " + emp1.getDepartment());
+        System.out.println("Employee 2 Salary: $" + emp2.getSalary());
+        
+        // Using setters with validation
+        emp1.setSalary(55000);  // Valid
+        emp2.setSalary(-1000);   // Will show error
+        
+        // Applying business logic
+        emp1.applyBonus(10);
+        emp1.displayInfo();
+    }
+}</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Abstraction -->
+                    <div class="path-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3><i class="fas fa-eye-slash"></i> 2. Learn Abstraction (Simplification)</h3>
+                            <p><strong>Why learn second?</strong> Abstraction helps you manage complexity by hiding implementation details.</p>
+                            
+                            <div class="step-details">
+                                <h4><i class="fas fa-lightbulb"></i> Key Concepts:</h4>
+                                <ul>
+                                    <li>Abstract classes vs Interfaces</li>
+                                    <li>Method declaration vs implementation</li>
+                                    <li>Hiding complex logic</li>
+                                    <li>Creating blueprints</li>
+                                </ul>
+                                
+                                <!-- NEW: Interfaces and Abstract Classes -->
+                                <div class="advanced-concept">
+                                    <h4><i class="fas fa-project-diagram"></i> Interfaces vs Abstract Classes</h4>
+                                    
+                                    <div class="comparison-table-container">
+                                        <table class="concept-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Feature</th>
+                                                    <th>Interface</th>
+                                                    <th>Abstract Class</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td><strong>Definition</strong></td>
+                                                    <td>Contract (what to do)</td>
+                                                    <td>Partial implementation (how to do)</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Methods</strong></td>
+                                                    <td>Abstract + default + static methods (Java 8+)</td>
+                                                    <td>Both abstract and concrete</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Variables</strong></td>
+                                                    <td>Only public static final</td>
+                                                    <td>Any type and modifier</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Multiple Inheritance</strong></td>
+                                                    <td>✓ (Class can implement multiple)</td>
+                                                    <td>✗ (Class can extend only one)</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Constructor</strong></td>
+                                                    <td>✗ No constructor</td>
+                                                    <td>✓ Has constructor</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Access Modifiers</strong></td>
+                                                    <td>Public only</td>
+                                                    <td>Any modifier</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>When to Use</strong></td>
+                                                    <td>Define capabilities/behavior</td>
+                                                    <td>Share code among related classes</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    
+                                    <div class="code-preview">
+                                        <h5><i class="fas fa-code"></i> Interfaces and Abstract Classes Example:</h5>
+                                        <pre><code class="java">// COMPLETE INTERFACE AND ABSTRACT CLASS EXAMPLE
+
+// Interface - defines a contract
+interface Payment {
+    // Constant (implicitly public static final)
+    double TAX_RATE = 0.18;
+    
+    // Abstract method (implicitly public abstract)
+    void processPayment(double amount);
+    
+    // Default method (Java 8+)
+    default void printReceipt() {
+        System.out.println("Payment receipt generated");
+    }
+    
+    // Static method (Java 8+)
+    static void displayPaymentInfo() {
+        System.out.println("This is a payment interface");
+    }
+}
+
+// Another interface for multiple inheritance
+interface Refundable {
+    void processRefund(double amount);
+    String getRefundPolicy();
+}
+
+// Abstract class - provides partial implementation
+abstract class OnlineService {
+    // Fields with different access modifiers
+    protected String serviceName;
+    private int serviceId;
+    public String version;
+    
+    // Constructor in abstract class
+    public OnlineService(String name) {
+        this.serviceName = name;
+        this.serviceId = generateId();
+        this.version = "1.0";
+    }
+    
+    // Abstract method - must be implemented by subclasses
+    public abstract void connect();
+    
+    // Concrete method - has implementation
+    public void disconnect() {
+        System.out.println(serviceName + " disconnected");
+    }
+    
+    // Private helper method
+    private int generateId() {
+        return (int)(Math.random() * 1000);
+    }
+    
+    // Protected method - can be used by subclasses
+    protected void logActivity(String activity) {
+        System.out.println("[" + serviceName + "] " + activity);
+    }
+}
+
+// Concrete class implementing multiple interfaces and extending abstract class
+class PayPalService extends OnlineService implements Payment, Refundable {
+    private String email;
+    private double balance;
+    
+    public PayPalService(String email) {
+        super("PayPal");
+        this.email = email;
+        this.balance = 0;
+    }
+    
+    // Implementing Payment interface methods
+    @Override
+    public void processPayment(double amount) {
+        if (amount > 0) {
+            balance += amount;
+            System.out.println("Payment processed: $" + amount);
+            printReceipt(); // Using default method
+            logActivity("Payment received: $" + amount);
+        }
+    }
+    
+    // Implementing Refundable interface methods
+    @Override
+    public void processRefund(double amount) {
+        if (amount > 0 && amount <= balance) {
+            balance -= amount;
+            System.out.println("Refund processed: $" + amount);
+            logActivity("Refund issued: $" + amount);
+        }
+    }
+    
+    @Override
+    public String getRefundPolicy() {
+        return "30-day money back guarantee";
+    }
+    
+    // Implementing abstract method from OnlineService
+    @Override
+    public void connect() {
+        System.out.println("Connecting to PayPal API...");
+        logActivity("Connected to service");
+    }
+    
+    // Additional method specific to PayPal
+    public void sendMoney(String recipient, double amount) {
+        if (amount > 0 && amount <= balance) {
+            balance -= amount;
+            System.out.println("Sent $" + amount + " to " + recipient);
+            logActivity("Money sent to " + recipient);
+        }
+    }
+    
+    public double getBalance() {
+        return balance;
+    }
+}
+
+// Another implementation
+class CreditCardService extends OnlineService implements Payment {
+    private String cardNumber;
+    private String cardHolder;
+    
+    public CreditCardService(String cardNumber, String cardHolder) {
+        super("Credit Card Processor");
+        this.cardNumber = cardNumber;
+        this.cardHolder = cardHolder;
+    }
+    
+    @Override
+    public void processPayment(double amount) {
+        System.out.println("Processing credit card payment...");
+        System.out.println("Cardholder: " + cardHolder);
+        System.out.println("Amount: $" + amount);
+        System.out.println("Tax: $" + (amount * Payment.TAX_RATE));
+        logActivity("Credit card payment processed");
+    }
+    
+    @Override
+    public void connect() {
+        System.out.println("Connecting to bank gateway...");
+        logActivity("Bank connection established");
+    }
+    
+    // Overriding default method
+    @Override
+    public void printReceipt() {
+        System.out.println("=== CREDIT CARD RECEIPT ===");
+        System.out.println("Card: **** **** **** " + cardNumber.substring(cardNumber.length() - 4));
+        System.out.println("Holder: " + cardHolder);
+        System.out.println("===========================");
+    }
+}
+
+// Real-world usage
+class PaymentSystemDemo {
+    public static void main(String[] args) {
+        System.out.println("=== PAYMENT SYSTEM DEMO ===\n");
+        
+        // Using interface reference for polymorphism
+        Payment paypal = new PayPalService("user@example.com");
+        Payment creditCard = new CreditCardService("1234567812345678", "John Doe");
+        
+        // Interface static method
+        Payment.displayPaymentInfo();
+        
+        // Process payments
+        System.out.println("\n1. PayPal Payment:");
+        paypal.processPayment(100.50);
+        paypal.printReceipt();
+        
+        System.out.println("\n2. Credit Card Payment:");
+        creditCard.processPayment(250.75);
+        creditCard.printReceipt();
+        
+        // Multiple interface implementation
+        System.out.println("\n3. Refund Processing:");
+        PayPalService paypalService = new PayPalService("merchant@example.com");
+        paypalService.processPayment(500);
+        
+        Refundable refundable = paypalService; // Same object, different interface
+        System.out.println("Refund Policy: " + refundable.getRefundPolicy());
+        refundable.processRefund(100);
+        
+        // Abstract class functionality
+        System.out.println("\n4. Service Management:");
+        paypalService.connect();
+        paypalService.disconnect();
+        
+        // Accessing interface constant
+        System.out.println("\nTax Rate (from interface): " + Payment.TAX_RATE);
+    }
+}</code></pre>
+                                    </div>
+                                </div>
+                                
+                                <h4><i class="fas fa-cube"></i> Real-World Examples:</h4>
+                                
+                                <div class="example-grid">
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-tv"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>TV Remote</h5>
+                                            <p>You press buttons without knowing infrared signals or circuit logic.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-credit-card"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Credit Card Payment</h5>
+                                            <p>You swipe card without knowing encryption and bank protocols.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-search"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Search Engine</h5>
+                                            <p>You type query without knowing crawling, indexing algorithms.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-car-side"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Car Brake System</h5>
+                                            <p>You press pedal without knowing hydraulic pressure systems.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="code-preview">
+                                    <h4><i class="fas fa-code"></i> Practical Implementation:</h4>
+                                    <pre><code class="java">// Complete Abstraction Example
+// Abstract class - defines what to do
+abstract class Vehicle {
+    // Abstract method - no implementation
+    abstract void start();
+    abstract void stop();
+    abstract void accelerate(int speed);
+    
+    // Concrete method - has implementation
+    public void honk() {
+        System.out.println("Beep beep!");
+    }
+    
+    // Common functionality
+    public void checkFuel() {
+        System.out.println("Checking fuel level...");
+    }
+}
+
+// Interface - contract for specific behavior
+interface ElectricVehicle {
+    void chargeBattery();
+    int getBatteryLevel();
+}
+
+// Concrete class implementing abstraction
+class Car extends Vehicle implements ElectricVehicle {
+    private String model;
+    private int batteryLevel;
+    
+    public Car(String model) {
+        this.model = model;
+        this.batteryLevel = 100;
+    }
+    
+    // Implementing abstract methods
+    @Override
+    void start() {
+        System.out.println(model + " starting electrically...");
+        // Complex ignition logic hidden from user
+        initializeSystems();
+        powerOnElectronics();
+        engageMotor();
+    }
+    
+    @Override
+    void stop() {
+        System.out.println(model + " stopping...");
+        // Complex stopping logic hidden
+        disengageMotor();
+        powerDownSystems();
+    }
+    
+    @Override
+    void accelerate(int speed) {
+        System.out.println("Accelerating to " + speed + " km/h");
+        // Complex acceleration logic hidden
+        adjustPowerOutput(speed);
+        manageBatteryUsage();
+    }
+    
+    // Implementing interface methods
+    @Override
+    public void chargeBattery() {
+        System.out.println("Charging battery...");
+        batteryLevel = 100;
+    }
+    
+    @Override
+    public int getBatteryLevel() {
+        return batteryLevel;
+    }
+    
+    // Private methods - hidden implementation
+    private void initializeSystems() {
+        // Complex initialization
+    }
+    
+    private void powerOnElectronics() {
+        // Electronics startup
+    }
+    
+    private void engageMotor() {
+        // Motor engagement logic
+    }
+    
+    private void disengageMotor() {
+        // Motor disengagement
+    }
+    
+    private void powerDownSystems() {
+        // Systems shutdown
+    }
+    
+    private void adjustPowerOutput(int speed) {
+        // Power adjustment logic
+    }
+    
+    private void manageBatteryUsage() {
+        // Battery management
+        batteryLevel -= 2;
+    }
+}</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Inheritance -->
+                    <div class="path-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3><i class="fas fa-sitemap"></i> 3. Master Inheritance (Reusability)</h3>
+                            <p><strong>Why learn third?</strong> Inheritance promotes code reuse and establishes relationships between classes.</p>
+                            
+                            <div class="step-details">
+                                <h4><i class="fas fa-lightbulb"></i> Key Concepts:</h4>
+                                <ul>
+                                    <li>Parent-Child relationship (IS-A)</li>
+                                    <li>Method overriding</li>
+                                    <li>Super keyword usage</li>
+                                    <li>Types of inheritance</li>
+                                </ul>
+                                
+                                <!-- NEW: Types of Inheritance and super keyword -->
+                                <div class="advanced-concept">
+                                    <h4><i class="fas fa-network-wired"></i> Types of Inheritance in Java</h4>
+                                    
+                                    <div class="inheritance-types">
+                                        <div class="type-card">
+                                            <div class="type-icon">
+                                                <i class="fas fa-link"></i>
+                                            </div>
+                                            <h5>1. Single Inheritance</h5>
+                                            <p>One class extends another class</p>
+                                            <pre><code class="java">class A {}
+class B extends A {}</code></pre>
+                                        </div>
+                                        
+                                        <div class="type-card">
+                                            <div class="type-icon">
+                                                <i class="fas fa-sitemap"></i>
+                                            </div>
+                                            <h5>2. Multilevel Inheritance</h5>
+                                            <p>Chain of inheritance (Grandparent → Parent → Child)</p>
+                                            <pre><code class="java">class A {}
+class B extends A {}
+class C extends B {}</code></pre>
+                                        </div>
+                                        
+                                        <div class="type-card">
+                                            <div class="type-icon">
+                                                <i class="fas fa-code-branch"></i>
+                                            </div>
+                                            <h5>3. Hierarchical Inheritance</h5>
+                                            <p>One parent, multiple children</p>
+                                            <pre><code class="java">class A {}
+class B extends A {}
+class C extends A {}
+class D extends A {}</code></pre>
+                                        </div>
+                                        
+                                        <div class="type-card">
+                                            <div class="type-icon">
+                                                <i class="fas fa-cogs"></i>
+                                            </div>
+                                            <h5>4. Hybrid Inheritance</h5>
+                                            <p>Combination through interfaces</p>
+                                            <pre><code class="java">interface A {}
+interface B {}
+class C implements A, B {}</code></pre>
+                                        </div>
+                                    </div>
+                                    
+                                    <h5><i class="fas fa-key"></i> Super Keyword Usage</h5>
+                                    <div class="code-preview">
+                                        <pre><code class="java">// SUPER KEYWORD COMPLETE EXAMPLE
+class Animal {
+    protected String name;
+    protected int age;
+    
+    // Parent constructor
+    public Animal(String name, int age) {
+        this.name = name;
+        this.age = age;
+        System.out.println("Animal constructor called");
+    }
+    
+    public void eat() {
+        System.out.println(name + " is eating...");
+    }
+    
+    public void sleep() {
+        System.out.println(name + " is sleeping...");
+    }
+}
+
+class Mammal extends Animal {
+    protected boolean hasFur;
+    protected String bloodType;
+    
+    // Child constructor using super()
+    public Mammal(String name, int age, boolean hasFur) {
+        // super() MUST be first statement
+        super(name, age);  // Call parent constructor
+        this.hasFur = hasFur;
+        this.bloodType = "Warm-blooded";
+        System.out.println("Mammal constructor called");
+    }
+    
+    // Method overriding
+    @Override
+    public void eat() {
+        super.eat();  // Call parent method
+        System.out.println(name + " eats as a mammal");
+    }
+    
+    // New method in child
+    public void feedMilk() {
+        System.out.println(name + " is feeding milk");
+    }
+    
+    // Accessing parent field using super
+    public void displayInfo() {
+        System.out.println("Name: " + super.name);  // Access parent field
+        System.out.println("Age: " + super.age);
+        System.out.println("Has Fur: " + hasFur);
+    }
+}
+
+class Dog extends Mammal {
+    private String breed;
+    private String color;
+    
+    // Multilevel inheritance constructor
+    public Dog(String name, int age, boolean hasFur, String breed, String color) {
+        super(name, age, hasFur);  // Call immediate parent constructor
+        this.breed = breed;
+        this.color = color;
+        System.out.println("Dog constructor called");
+    }
+    
+    @Override
+    public void eat() {
+        super.eat();  // Call Mammal's eat() which calls Animal's eat()
+        System.out.println(name + " eats dog food");
+    }
+    
+    // Method with super in different contexts
+    public void bark() {
+        System.out.println(name + " (" + breed + ") barks!");
+    }
+    
+    public void fullInfo() {
+        // Can call methods from any level in hierarchy
+        super.eat();      // Calls Mammal's eat()
+        super.sleep();    // Calls Animal's sleep()
+        super.feedMilk(); // Calls Mammal's feedMilk()
+        this.bark();      // Calls Dog's bark()
+    }
+}
+
+// Real-world problem: Animal Shelter Management
+class AnimalShelter {
+    public static void main(String[] args) {
+        System.out.println("=== ANIMAL SHELTER SYSTEM ===\n");
+        
+        // Creating objects with inheritance hierarchy
+        Dog myDog = new Dog("Buddy", 3, true, "Golden Retriever", "Golden");
+        
+        System.out.println("\n=== METHOD CALLS ===");
+        myDog.eat();        // Calls Dog's eat() which calls parent methods
+        myDog.sleep();      // Calls Animal's sleep()
+        myDog.feedMilk();   // Calls Mammal's feedMilk()
+        myDog.bark();       // Calls Dog's bark()
+        
+        System.out.println("\n=== DISPLAY INFO ===");
+        myDog.displayInfo();
+        
+        System.out.println("\n=== FULL INFO ===");
+        myDog.fullInfo();
+        
+        // Polymorphism with super class reference
+        System.out.println("\n=== POLYMORPHISM ===");
+        Animal animalRef = myDog;  // Dog is-an Animal
+        animalRef.eat();    // Calls Dog's eat() (runtime polymorphism)
+        animalRef.sleep();  // Calls Animal's sleep()
+        
+        // Cannot access Dog-specific methods through Animal reference
+        // animalRef.bark(); // Compile error
+        
+        // Type casting
+        if (animalRef instanceof Dog) {
+            Dog dogAgain = (Dog) animalRef;
+            dogAgain.bark();
+        }
+    }
+}</code></pre>
+                                    </div>
+                                </div>
+                                
+                                <h4><i class="fas fa-cube"></i> Real-World Examples:</h4>
+                                
+                                <div class="example-grid">
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-dna"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Biological Inheritance</h5>
+                                            <p>Children inherit traits from parents but can have unique features.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-graduation-cap"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>University Degrees</h5>
+                                            <p>Bachelor's degree is base, Master's inherits and adds specialization.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-briefcase"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Company Hierarchy</h5>
+                                            <p>Manager inherits Employee properties and adds management capabilities.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-mobile-alt"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Smartphone Models</h5>
+                                            <p>New model inherits features from previous model and adds new ones.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="code-preview">
+                                    <h4><i class="fas fa-code"></i> Practical Implementation:</h4>
+                                    <pre><code class="java">// Complete Inheritance Hierarchy
+// Base class
+class Animal {
+    protected String name;
+    protected int age;
+    
+    public Animal(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+    
+    // Common methods
+    public void eat() {
+        System.out.println(name + " is eating...");
+    }
+    
+    public void sleep() {
+        System.out.println(name + " is sleeping...");
+    }
+    
+    public void makeSound() {
+        System.out.println(name + " makes a generic animal sound");
+    }
+    
+    // Getter methods
+    public String getName() {
+        return name;
+    }
+    
+    public int getAge() {
+        return age;
+    }
+}
+
+// Intermediate class
+class Mammal extends Animal {
+    protected boolean hasFur;
+    protected String gestationPeriod;
+    
+    public Mammal(String name, int age, boolean hasFur, String gestation) {
+        super(name, age);  // Call parent constructor
+        this.hasFur = hasFur;
+        this.gestationPeriod = gestation;
+    }
+    
+    // Additional methods for mammals
+    public void feedMilk() {
+        System.out.println(name + " is feeding milk to young ones");
+    }
+    
+    public boolean hasFur() {
+        return hasFur;
+    }
+    
+    @Override
+    public void makeSound() {
+        System.out.println(name + " makes mammal sound");
+    }
+}
+
+// Specialized class
+class Dog extends Mammal {
+    private String breed;
+    private boolean isTrained;
+    
+    public Dog(String name, int age, String breed, boolean isTrained) {
+        super(name, age, true, "2 months");
+        this.breed = breed;
+        this.isTrained = isTrained;
+    }
+    
+    // Specialized methods
+    public void bark() {
+        System.out.println(name + " (Breed: " + breed + ") says: Woof! Woof!");
+    }
+    
+    public void fetch() {
+        System.out.println(name + " is fetching the ball");
+    }
+    
+    // Overriding parent method
+    @Override
+    public void makeSound() {
+        bark();  // Dogs bark instead of generic sound
+    }
+    
+    // New functionality
+    public void performTrick(String trick) {
+        if (isTrained) {
+            System.out.println(name + " performs trick: " + trick);
+        } else {
+            System.out.println(name + " needs training first!");
+        }
+    }
+    
+    // Getter methods
+    public String getBreed() {
+        return breed;
+    }
+    
+    public boolean isTrained() {
+        return isTrained;
+    }
+}
+
+// Another specialized class
+class Cat extends Mammal {
+    private String color;
+    private boolean isIndoor;
+    
+    public Cat(String name, int age, String color, boolean isIndoor) {
+        super(name, age, true, "2 months");
+        this.color = color;
+        this.isIndoor = isIndoor;
+    }
+    
+    // Specialized methods
+    public void meow() {
+        System.out.println(name + " (Color: " + color + ") says: Meow!");
+    }
+    
+    public void purr() {
+        System.out.println(name + " is purring...");
+    }
+    
+    // Overriding parent method
+    @Override
+    public void makeSound() {
+        meow();  // Cats meow
+    }
+    
+    @Override
+    public void eat() {
+        System.out.println(name + " is eating cat food delicately");
+        super.eat();  // Can still call parent method
+    }
+}</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4: Polymorphism -->
+                    <div class="path-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3><i class="fas fa-random"></i> 4. Understand Polymorphism (Flexibility)</h3>
+                            <p><strong>Why learn last?</strong> Polymorphism builds on inheritance and encapsulation to provide flexibility in method behavior.</p>
+                            
+                            <div class="step-details">
+                                <h4><i class="fas fa-lightbulb"></i> Key Concepts:</h4>
+                                <ul>
+                                    <li>Method overriding (Runtime polymorphism)</li>
+                                    <li>Method overloading (Compile-time polymorphism)</li>
+                                    <li>Interface-based polymorphism</li>
+                                    <li>Dynamic method dispatch</li>
+                                </ul>
+                                
+                                <!-- NEW: Detailed Polymorphism Types -->
+                                <div class="advanced-concept">
+                                    <h4><i class="fas fa-exchange-alt"></i> Types of Polymorphism</h4>
+                                    
+                                    <div class="polymorphism-types">
+                                        <div class="poly-card">
+                                            <div class="poly-icon">
+                                                <i class="fas fa-cogs"></i>
+                                            </div>
+                                            <h5>1. Compile-time Polymorphism (Static)</h5>
+                                            <p><strong>Method Overloading</strong></p>
+                                            <ul>
+                                                <li>Same method name, different parameters</li>
+                                                <li>Decided at compile time</li>
+                                                <li>Also called "early binding"</li>
+                                                <li>Within same class</li>
+                                            </ul>
+                                        </div>
+                                        
+                                        <div class="poly-card">
+                                            <div class="poly-icon">
+                                                <i class="fas fa-bolt"></i>
+                                            </div>
+                                            <h5>2. Runtime Polymorphism (Dynamic)</h5>
+                                            <p><strong>Method Overriding</strong></p>
+                                            <ul>
+                                                <li>Same method signature in parent/child</li>
+                                                <li>Decided at runtime</li>
+                                                <li>Also called "late binding"</li>
+                                                <li>Requires inheritance</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="code-preview">
+                                        <h5><i class="fas fa-code"></i> Complete Polymorphism Example:</h5>
+                                        <pre><code class="java">// COMPLETE POLYMORPHISM DEMONSTRATION
+
+// ========== COMPILE-TIME POLYMORPHISM (Overloading) ==========
+class Calculator {
+    // Overloaded methods - same name, different parameters
+    
+    // Integer addition
+    public int add(int a, int b) {
+        System.out.println("Adding integers: " + a + " + " + b);
+        return a + b;
+    }
+    
+    // Double addition (different parameter types)
+    public double add(double a, double b) {
+        System.out.println("Adding doubles: " + a + " + " + b);
+        return a + b;
+    }
+    
+    // Three parameters (different number)
+    public int add(int a, int b, int c) {
+        System.out.println("Adding three integers: " + a + " + " + b + " + " + c);
+        return a + b + c;
+    }
+    
+    // String concatenation (different parameter types)
+    public String add(String a, String b) {
+        System.out.println("Concatenating strings: '" + a + "' + '" + b + "'");
+        return a + b;
+    }
+    
+    // Array sum (different parameter type)
+    public int add(int[] numbers) {
+        int sum = 0;
+        for (int num : numbers) {
+            sum += num;
+        }
+        System.out.println("Sum of array: " + sum);
+        return sum;
+    }
+    
+    // Varargs (variable arguments)
+    public int add(int... numbers) {
+        int sum = 0;
+        for (int num : numbers) {
+            sum += num;
+        }
+        System.out.println("Sum using varargs: " + sum);
+        return sum;
+    }
+    
+    // Different return type with same parameters (NOT overloading - compile error)
+    // public double add(int a, int b) { return a + b; } // ERROR
+}
+
+// ========== RUNTIME POLYMORPHISM (Overriding) ==========
+class BankAccount {
+    protected String accountNumber;
+    protected double balance;
+    
+    public BankAccount(String accountNumber) {
+        this.accountNumber = accountNumber;
+        this.balance = 0;
+    }
+    
+    // Method to be overridden
+    public void deposit(double amount) {
+        balance += amount;
+        System.out.println("Deposited $" + amount + " to account " + accountNumber);
+    }
+    
+    public void withdraw(double amount) {
+        if (amount <= balance) {
+            balance -= amount;
+            System.out.println("Withdrew $" + amount + " from account " + accountNumber);
+        } else {
+            System.out.println("Insufficient funds in account " + accountNumber);
+        }
+    }
+    
+    public double getBalance() {
+        return balance;
+    }
+    
+    // Final method - cannot be overridden
+    public final String getAccountNumber() {
+        return accountNumber;
+    }
+    
+    // Static method - not polymorphic
+    public static void bankInfo() {
+        System.out.println("This is a bank account");
+    }
+}
+
+class SavingsAccount extends BankAccount {
+    private double interestRate;
+    
+    public SavingsAccount(String accountNumber, double interestRate) {
+        super(accountNumber);
+        this.interestRate = interestRate;
+    }
+    
+    // Overriding deposit method
+    @Override
+    public void deposit(double amount) {
+        super.deposit(amount); // Call parent method
+        // Additional functionality
+        double interest = amount * interestRate;
+        balance += interest;
+        System.out.println("Interest added: $" + interest);
+    }
+    
+    // Overriding withdraw with stricter rules
+    @Override
+    public void withdraw(double amount) {
+        if (amount <= balance && amount <= 10000) { // Limit for savings
+            balance -= amount;
+            System.out.println("Withdrew $" + amount + " from savings account");
+        } else {
+            System.out.println("Withdrawal limit exceeded or insufficient funds");
+        }
+    }
+    
+    // New method specific to SavingsAccount
+    public void applyMonthlyInterest() {
+        double interest = balance * interestRate;
+        balance += interest;
+        System.out.println("Monthly interest applied: $" + interest);
+    }
+    
+    // Hiding static method (not overriding)
+    public static void bankInfo() {
+        System.out.println("This is a savings account");
+    }
+}
+
+class CurrentAccount extends BankAccount {
+    private double overdraftLimit;
+    
+    public CurrentAccount(String accountNumber, double overdraftLimit) {
+        super(accountNumber);
+        this.overdraftLimit = overdraftLimit;
+    }
+    
+    // Overriding withdraw with overdraft facility
+    @Override
+    public void withdraw(double amount) {
+        if (amount <= balance + overdraftLimit) {
+            balance -= amount;
+            System.out.println("Withdrew $" + amount + " from current account");
+            if (balance < 0) {
+                System.out.println("Overdraft used. Current balance: $" + balance);
+            }
+        } else {
+            System.out.println("Exceeds overdraft limit");
+        }
+    }
+    
+    // Additional functionality
+    public void issueCheque(double amount) {
+        System.out.println("Cheque issued for $" + amount + " from account " + accountNumber);
+    }
+}
+
+// ========== INTERFACE POLYMORPHISM ==========
+interface Notification {
+    void send(String message);
+    
+    // Default method (Java 8+)
+    default String getProvider() {
+        return "Generic Notification Service";
+    }
+    
+    // Static method
+    static void serviceStatus() {
+        System.out.println("Notification service is active");
+    }
+}
+
+class EmailNotification implements Notification {
+    private String emailAddress;
+    
+    public EmailNotification(String emailAddress) {
+        this.emailAddress = emailAddress;
+    }
+    
+    @Override
+    public void send(String message) {
+        System.out.println("Sending email to " + emailAddress + ": " + message);
+    }
+    
+    @Override
+    public String getProvider() {
+        return "Email Service Provider";
+    }
+}
+
+class SMSNotification implements Notification {
+    private String phoneNumber;
+    
+    public SMSNotification(String phoneNumber) {
+        this.phoneNumber = phoneNumber;
+    }
+    
+    @Override
+    public void send(String message) {
+        System.out.println("Sending SMS to " + phoneNumber + ": " + message);
+    }
+}
+
+class PushNotification implements Notification {
+    private String deviceId;
+    
+    public PushNotification(String deviceId) {
+        this.deviceId = deviceId;
+    }
+    
+    @Override
+    public void send(String message) {
+        System.out.println("Sending push notification to device " + deviceId + ": " + message);
+    }
+    
+    // Additional method
+    public void sendUrgent(String message) {
+        System.out.println("URGENT: " + message + " to device " + deviceId);
+    }
+}
+
+// ========== REAL-WORLD APPLICATION ==========
+class BankingSystem {
+    public static void main(String[] args) {
+        System.out.println("=== COMPILE-TIME POLYMORPHISM (Method Overloading) ===\n");
+        
+        Calculator calc = new Calculator();
+        System.out.println("Result 1: " + calc.add(10, 20));
+        System.out.println("Result 2: " + calc.add(10.5, 20.7));
+        System.out.println("Result 3: " + calc.add(10, 20, 30));
+        System.out.println("Result 4: " + calc.add("Hello", " World"));
+        
+        int[] nums = {1, 2, 3, 4, 5};
+        System.out.println("Result 5: " + calc.add(nums));
+        System.out.println("Result 6: " + calc.add(1, 2, 3, 4, 5));
+        
+        System.out.println("\n=== RUNTIME POLYMORPHISM (Method Overriding) ===\n");
+        
+        // Parent reference holding child objects
+        BankAccount account1 = new SavingsAccount("SAV001", 0.05);
+        BankAccount account2 = new CurrentAccount("CUR001", 5000);
+        
+        // Same method, different behavior
+        account1.deposit(10000);
+        account2.deposit(10000);
+        
+        account1.withdraw(12000); // Will fail (limit)
+        account2.withdraw(12000); // Will succeed (overdraft)
+        
+        System.out.println("\nSavings Balance: $" + account1.getBalance());
+        System.out.println("Current Balance: $" + account2.getBalance());
+        
+        // Type-specific methods require casting
+        if (account1 instanceof SavingsAccount) {
+            SavingsAccount savings = (SavingsAccount) account1;
+            savings.applyMonthlyInterest();
+        }
+        
+        if (account2 instanceof CurrentAccount) {
+            CurrentAccount current = (CurrentAccount) account2;
+            current.issueCheque(5000);
+        }
+        
+        System.out.println("\n=== INTERFACE POLYMORPHISM ===\n");
+        
+        // Array of interface type
+        Notification[] notifications = {
+            new EmailNotification("user@example.com"),
+            new SMSNotification("+1234567890"),
+            new PushNotification("DEVICE123")
+        };
+        
+        // Same interface, different implementations
+        String alert = "System maintenance scheduled for tonight";
+        for (Notification notification : notifications) {
+            notification.send(alert);
+            System.out.println("Provider: " + notification.getProvider());
+        }
+        
+        // Interface static method
+        Notification.serviceStatus();
+        
+        System.out.println("\n=== DYNAMIC METHOD DISPATCH DEMO ===\n");
+        
+        BankAccount[] accounts = {
+            new BankAccount("GEN001"),
+            new SavingsAccount("SAV002", 0.04),
+            new CurrentAccount("CUR002", 3000)
+        };
+        
+        for (BankAccount acc : accounts) {
+            acc.deposit(5000);
+            acc.withdraw(2000);
+            System.out.println("Account type: " + acc.getClass().getSimpleName());
+            System.out.println("Balance: $" + acc.getBalance());
+            System.out.println("---");
+        }
+        
+        System.out.println("\n=== KEY POINTS ===\n");
+        System.out.println("1. Overloading = Same class, different parameters");
+        System.out.println("2. Overriding = Different class, same signature");
+        System.out.println("3. Compile-time = Decided by compiler");
+        System.out.println("4. Runtime = Decided at execution");
+        System.out.println("5. Final methods cannot be overridden");
+        System.out.println("6. Static methods are not polymorphic");
+        System.out.println("7. Use instanceof for type checking");
+    }
+}</code></pre>
+                                    </div>
+                                </div>
+                                
+                                <h4><i class="fas fa-cube"></i> Real-World Examples:</h4>
+                                
+                                <div class="example-grid">
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-remote"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Universal Remote</h5>
+                                            <p>Same power button controls TV, AC, DVD differently.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-print"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Printer Functions</h5>
+                                            <p>Same print() method works for documents, photos, emails differently.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-calculator"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Calculator Operations</h5>
+                                            <p>Same add() method works for integers, decimals, fractions.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="example-card">
+                                        <div class="example-icon">
+                                            <i class="fas fa-language"></i>
+                                        </div>
+                                        <div class="example-details">
+                                            <h5>Language Translation</h5>
+                                            <p>Same translate() method works for English, Spanish, Chinese differently.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="code-preview">
+                                    <h4><i class="fas fa-code"></i> Practical Implementation:</h4>
+                                    <pre><code class="java">// Complete Polymorphism Example
+// Interface for polymorphism
+interface PaymentMethod {
+    void processPayment(double amount);
+    String getPaymentDetails();
+}
+
+// Different implementations
+class CreditCardPayment implements PaymentMethod {
+    private String cardNumber;
+    private String cardHolder;
+    
+    public CreditCardPayment(String cardNumber, String cardHolder) {
+        this.cardNumber = cardNumber;
+        this.cardHolder = cardHolder;
+    }
+    
+    @Override
+    public void processPayment(double amount) {
+        System.out.println("Processing credit card payment of $" + amount);
+        System.out.println("Card: **** **** **** " + cardNumber.substring(cardNumber.length() - 4));
+        validateCard();
+        chargeCard(amount);
+        generateReceipt();
+    }
+    
+    @Override
+    public String getPaymentDetails() {
+        return "Credit Card - Holder: " + cardHolder;
+    }
+    
+    private void validateCard() {
+        System.out.println("Validating credit card...");
+    }
+    
+    private void chargeCard(double amount) {
+        System.out.println("Charging $" + amount + " to card");
+    }
+    
+    private void generateReceipt() {
+        System.out.println("Credit card receipt generated");
+    }
+}
+
+class PayPalPayment implements PaymentMethod {
+    private String email;
+    
+    public PayPalPayment(String email) {
+        this.email = email;
+    }
+    
+    @Override
+    public void processPayment(double amount) {
+        System.out.println("Processing PayPal payment of $" + amount);
+        System.out.println("PayPal email: " + email);
+        redirectToPayPal();
+        authenticateUser();
+        completePayPalTransaction(amount);
+    }
+    
+    @Override
+    public String getPaymentDetails() {
+        return "PayPal - Email: " + email;
+    }
+    
+    private void redirectToPayPal() {
+        System.out.println("Redirecting to PayPal...");
+    }
+    
+    private void authenticateUser() {
+        System.out.println("Authenticating PayPal user...");
+    }
+    
+    private void completePayPalTransaction(double amount) {
+        System.out.println("Completing PayPal transaction...");
+    }
+}
+
+class CashPayment implements PaymentMethod {
+    @Override
+    public void processPayment(double amount) {
+        System.out.println("Processing cash payment of $" + amount);
+        System.out.println("Please pay $" + amount + " in cash");
+        System.out.println("Payment received in cash");
+    }
+    
+    @Override
+    public String getPaymentDetails() {
+        return "Cash Payment";
+    }
+}
+
+// Method Overloading Example (Compile-time Polymorphism)
+class Calculator {
+    // Same method name, different parameters
+    public int add(int a, int b) {
+        System.out.println("Adding two integers: " + a + " + " + b);
+        return a + b;
+    }
+    
+    public double add(double a, double b) {
+        System.out.println("Adding two doubles: " + a + " + " + b);
+        return a + b;
+    }
+    
+    public int add(int a, int b, int c) {
+        System.out.println("Adding three integers: " + a + " + " + b + " + " + c);
+        return a + b + c;
+    }
+    
+    public String add(String a, String b) {
+        System.out.println("Concatenating strings: '" + a + "' + '" + b + "'");
+        return a + b;
+    }
+}
+
+// Runtime Polymorphism in action
+class PaymentProcessor {
+    public void executePayment(PaymentMethod method, double amount) {
+        System.out.println("\n=== Processing Payment ===");
+        System.out.println("Method: " + method.getPaymentDetails());
+        method.processPayment(amount);
+        System.out.println("=== Payment Complete ===\n");
+    }
+}</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advanced OOP Concepts -->
+                <div class="advanced-section">
+                    <div class="section-header">
+                        <h3><i class="fas fa-rocket"></i> Advanced OOP Mastery</h3>
+                        <div class="complexity-meter">
+                            <div class="meter-bar" style="width: 95%"></div>
+                            <span>Mastery Level: Expert</span>
+                        </div>
+                    </div>
+                    
+                    <div class="advanced-grid">
+                        <!-- Virtual Classes Explanation -->
+                        <div class="advanced-card">
+                            <div class="advanced-icon">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <h4>Virtual Classes in Java</h4>
+                            <p><strong>Java does NOT have "virtual" keyword like C++</strong>. In Java, all non-static methods are virtual by default.</p>
+                            <div class="code-preview">
+                                <pre><code class="java">// In Java, ALL non-static methods are "virtual"
+// No virtual keyword needed
+
+class Parent {
+    // This method is automatically virtual
+    public void show() {
+        System.out.println("Parent show()");
+    }
+    
+    // Final method - NOT virtual (cannot be overridden)
+    public final void finalMethod() {
+        System.out.println("This cannot be overridden");
+    }
+    
+    // Static method - NOT virtual
+    public static void staticMethod() {
+        System.out.println("Parent static method");
+    }
+}
+
+class Child extends Parent {
+    // Automatically overrides parent's virtual method
+    @Override
+    public void show() {
+        System.out.println("Child show() - runtime polymorphism");
+    }
+    
+    // Cannot override final method
+    // public void finalMethod() {} // Compile error
+    
+    // This HIDES parent static method (not overriding)
+    public static void staticMethod() {
+        System.out.println("Child static method");
+    }
+}
+
+public class VirtualDemo {
+    public static void main(String[] args) {
+        Parent obj = new Child();
+        obj.show(); // Calls Child's show() - virtual dispatch
+        
+        // Static methods are not virtual
+        Parent.staticMethod(); // Calls Parent's static method
+        Child.staticMethod();  // Calls Child's static method
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <!-- Super Constructor -->
+                        <div class="advanced-card">
+                            <div class="advanced-icon">
+                                <i class="fas fa-hard-hat"></i>
+                            </div>
+                            <h4>Super Constructors</h4>
+                            <p>Using super() to call parent constructors in inheritance hierarchy.</p>
+                            <div class="code-preview">
+                                <pre><code class="java">// SUPER CONSTRUCTOR COMPLETE EXAMPLE
+class Person {
+    private String name;
+    private int age;
+    
+    // Default constructor
+    public Person() {
+        this.name = "Unknown";
+        this.age = 0;
+        System.out.println("Person default constructor");
+    }
+    
+    // Parameterized constructor
+    public Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+        System.out.println("Person parameterized constructor");
+    }
+    
+    // Copy constructor
+    public Person(Person other) {
+        this.name = other.name;
+        this.age = other.age;
+        System.out.println("Person copy constructor");
+    }
+}
+
+class Employee extends Person {
+    private String employeeId;
+    private double salary;
+    
+    // Must call super() explicitly if no default constructor
+    public Employee(String name, int age, String empId, double salary) {
+        // super() must be FIRST statement
+        super(name, age); // Call parent constructor
+        this.employeeId = empId;
+        this.salary = salary;
+        System.out.println("Employee constructor");
+    }
+    
+    // Using different super() call
+    public Employee(String empId) {
+        super(); // Calls Person default constructor
+        this.employeeId = empId;
+        this.salary = 0;
+    }
+    
+    // Using super() with copy constructor
+    public Employee(Person person, String empId, double salary) {
+        super(person); // Call parent copy constructor
+        this.employeeId = empId;
+        this.salary = salary;
+    }
+}
+
+class Manager extends Employee {
+    private String department;
+    private int teamSize;
+    
+    public Manager(String name, int age, String empId, 
+                   double salary, String dept, int teamSize) {
+        // Chain of super() calls: Manager → Employee → Person
+        super(name, age, empId, salary);
+        this.department = dept;
+        this.teamSize = teamSize;
+        System.out.println("Manager constructor");
+    }
+}
+
+public class SuperConstructorDemo {
+    public static void main(String[] args) {
+        System.out.println("=== CONSTRUCTOR CHAINING ===");
+        Manager mgr = new Manager("Alice", 35, "M001", 
+                                 75000, "Engineering", 10);
+        
+        System.out.println("\n=== IMPORTANT RULES ===");
+        System.out.println("1. super() must be first statement in constructor");
+        System.out.println("2. If no super() call, compiler adds super()");
+        System.out.println("3. this() and super() cannot both be in same constructor");
+        System.out.println("4. Constructor chaining follows inheritance hierarchy");
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <!-- Packages -->
+                        <div class="advanced-card">
+                            <div class="advanced-icon">
+                                <i class="fas fa-box"></i>
+                            </div>
+                            <h4>Packages in Java</h4>
+                            <p>Organizing classes into namespaces and managing access.</p>
+                            <div class="code-preview">
+                                <pre><code class="java">// PACKAGES DEMONSTRATION
+// File: com/company/bank/Account.java
+package com.company.bank;
+
+public class Account {
+    private String accountNumber;
+    double balance; // package-private
+    protected String accountType;
+    public String accountHolder;
+    
+    public Account(String accNum, String holder) {
+        this.accountNumber = accNum;
+        this.accountHolder = holder;
+        this.balance = 0;
+    }
+    
+    public void deposit(double amount) {
+        balance += amount;
+    }
+    
+    protected void applyInterest() {
+        // Implementation
+    }
+    
+    // Package-private method
+    void internalProcess() {
+        System.out.println("Internal processing");
+    }
+}
+
+// File: com/company/bank/SavingsAccount.java
+package com.company.bank;
+
+public class SavingsAccount extends Account {
+    private double interestRate;
+    
+    public SavingsAccount(String accNum, String holder, double rate) {
+        super(accNum, holder);
+        this.interestRate = rate;
+        this.accountType = "Savings"; // Can access protected
+        this.balance = 100; // Can access package-private
+    }
+    
+    @Override
+    protected void applyInterest() {
+        balance += balance * interestRate;
+    }
+    
+    public void showBalance() {
+        System.out.println("Balance: $" + balance);
+    }
+}
+
+// File: com/company/util/DateUtil.java
+package com.company.util;
+
+public class DateUtil {
+    public static String getCurrentDate() {
+        return "2024-01-15";
+    }
+}
+
+// File: com/company/Main.java
+package com.company;
+
+import com.company.bank.Account;
+import com.company.bank.SavingsAccount;
+import com.company.util.DateUtil;
+// import com.company.bank.*; // Wildcard import
+
+public class Main {
+    public static void main(String[] args) {
+        Account acc = new Account("123", "John");
+        SavingsAccount savings = new SavingsAccount("456", "Alice", 0.05);
+        
+        System.out.println("Date: " + DateUtil.getCurrentDate());
+        
+        // Access modifiers in action:
+        acc.accountHolder = "Jane"; // Public - accessible
+        // acc.balance = 1000; // Error - package-private
+        // acc.accountType = "Current"; // Error - protected
+        // acc.accountNumber = "999"; // Error - private
+        
+        savings.deposit(500);
+        savings.showBalance();
+    }
+}
+
+/*
+Package Structure:
+com/
+  company/
+    bank/
+      Account.java
+      SavingsAccount.java
+    util/
+      DateUtil.java
+    Main.java
+
+Key Points:
+1. Packages prevent naming conflicts
+2. Package name = directory structure
+3. import statements bring classes into scope
+4. Access modifiers control package visibility
+*/</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- More Advanced Concepts -->
+                    <div class="advanced-grid">
+                        <!-- Composition over Inheritance -->
+                        <div class="advanced-card">
+                            <div class="advanced-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <h4>Composition over Inheritance</h4>
+                            <p>Modern OOP prefers "has-a" relationships over "is-a" for better flexibility and maintenance.</p>
+                            <div class="code-preview">
+                                <pre><code class="java">// COMPOSITION vs INHERITANCE
+// Composition (Preferred) - HAS-A relationship
+class Engine {
+    private String type;
+    
+    public Engine(String type) {
+        this.type = type;
+    }
+    
+    public void start() {
+        System.out.println(type + " engine starting...");
+    }
+    
+    public void stop() {
+        System.out.println(type + " engine stopping...");
+    }
+}
+
+class Car {
+    private Engine engine;  // Composition: Car HAS-A Engine
+    private String model;
+    
+    public Car(String model, String engineType) {
+        this.model = model;
+        this.engine = new Engine(engineType); // Creating part
+    }
+    
+    public void startCar() {
+        System.out.println(model + " car:");
+        engine.start();
+        System.out.println("Car started successfully");
+    }
+    
+    public void stopCar() {
+        engine.stop();
+        System.out.println("Car stopped");
+    }
+    
+    // Can change engine at runtime
+    public void changeEngine(String newType) {
+        this.engine = new Engine(newType);
+        System.out.println("Engine changed to " + newType);
+    }
+}
+
+// Inheritance (Less Flexible) - IS-A relationship
+class Vehicle {
+    public void move() {
+        System.out.println("Vehicle moving");
+    }
+}
+
+class RacingCar extends Vehicle {  // RacingCar IS-A Vehicle
+    @Override
+    public void move() {
+        System.out.println("Racing car moving at high speed");
+    }
+}
+
+// Problem with Inheritance: What if Car needs multiple engines?
+// class FlyingCar extends Vehicle { 
+//     // Can't extend both Car and Aircraft
+// }
+
+// Solution with Composition
+class Aircraft {
+    public void fly() {
+        System.out.println("Aircraft flying");
+    }
+}
+
+class FlyingCar {
+    private Car car;          // HAS-A Car
+    private Aircraft aircraft; // HAS-A Aircraft
+    
+    public FlyingCar(String model) {
+        this.car = new Car(model, "Jet");
+        this.aircraft = new Aircraft();
+    }
+    
+    public void drive() {
+        car.startCar();
+    }
+    
+    public void fly() {
+        aircraft.fly();
+    }
+}
+
+public class CompositionDemo {
+    public static void main(String[] args) {
+        System.out.println("=== COMPOSITION EXAMPLE ===");
+        Car myCar = new Car("Toyota", "V6");
+        myCar.startCar();
+        myCar.changeEngine("Electric"); // Flexible
+        
+        System.out.println("\n=== COMPOSITION OVER INHERITANCE ===");
+        FlyingCar flyingCar = new FlyingCar("FutureX");
+        flyingCar.drive();
+        flyingCar.fly();
+        
+        System.out.println("\n=== BENEFITS ===");
+        System.out.println("1. More flexible than inheritance");
+        System.out.println("2. Can change behavior at runtime");
+        System.out.println("3. Avoids inheritance hierarchy problems");
+        System.out.println("4. Follows 'favor composition over inheritance' principle");
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <!-- SOLID Principles -->
+                        <div class="advanced-card">
+                            <div class="advanced-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <h4>SOLID Principles</h4>
+                            <p>Five design principles for maintainable and scalable OOP design.</p>
+                            <div class="code-preview">
+                                <pre><code class="java">// SOLID PRINCIPLES IN JAVA
+
+// 1. SINGLE RESPONSIBILITY PRINCIPLE (SRP)
+// A class should have only one reason to change
+
+// BAD: Mixing responsibilities
+class UserBad {
+    private String name;
+    private String email;
+    
+    public void saveToDatabase() { /* DB logic */ }
+    public void sendEmail() { /* Email logic */ }
+    public void validate() { /* Validation logic */ }
+}
+
+// GOOD: Separate classes for separate responsibilities
+class User {
+    private String name;
+    private String email;
+    
+    // User-related methods only
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+}
+
+class UserRepository {
+    public void save(User user) { 
+        System.out.println("Saving user to database");
+    }
+}
+
+class EmailService {
+    public void sendEmail(User user, String message) {
+        System.out.println("Sending email to " + user.getName());
+    }
+}
+
+class UserValidator {
+    public boolean validate(User user) {
+        return user.getName() != null && !user.getName().isEmpty();
+    }
+}
+
+// 2. OPEN/CLOSED PRINCIPLE (OCP)
+// Open for extension, closed for modification
+
+interface Shape {
+    double calculateArea();
+}
+
+class Rectangle implements Shape {
+    private double width;
+    private double height;
+    
+    public Rectangle(double w, double h) {
+        this.width = w;
+        this.height = h;
+    }
+    
+    @Override
+    public double calculateArea() {
+        return width * height;
+    }
+}
+
+class Circle implements Shape {
+    private double radius;
+    
+    public Circle(double r) {
+        this.radius = r;
+    }
+    
+    @Override
+    public double calculateArea() {
+        return Math.PI * radius * radius;
+    }
+}
+
+// Can add new shapes without modifying AreaCalculator
+class AreaCalculator {
+    public double calculateTotalArea(List<Shape> shapes) {
+        double total = 0;
+        for (Shape shape : shapes) {
+            total += shape.calculateArea();
+        }
+        return total;
+    }
+}
+
+// 3. LISKOV SUBSTITUTION PRINCIPLE (LSP)
+// Subtypes must be substitutable for their base types
+
+class Bird {
+    public void eat() {
+        System.out.println("Bird eating");
+    }
+}
+
+class FlyingBird extends Bird {
+    public void fly() {
+        System.out.println("Bird flying");
+    }
+}
+
+class Sparrow extends FlyingBird {
+    // Can substitute for Bird and FlyingBird
+}
+
+class Ostrich extends Bird {
+    // Can substitute for Bird but not FlyingBird
+    // Doesn't violate LSP because it doesn't try to fly
+}
+
+// 4. INTERFACE SEGREGATION PRINCIPLE (ISP)
+// Clients shouldn't be forced to depend on interfaces they don't use
+
+// BAD: Fat interface
+interface WorkerBad {
+    void work();
+    void eat();
+    void sleep();
+}
+
+// GOOD: Segregated interfaces
+interface Workable {
+    void work();
+}
+
+interface Eatable {
+    void eat();
+}
+
+interface Sleepable {
+    void sleep();
+}
+
+class Human implements Workable, Eatable, Sleepable {
+    public void work() { System.out.println("Human working"); }
+    public void eat() { System.out.println("Human eating"); }
+    public void sleep() { System.out.println("Human sleeping"); }
+}
+
+class Robot implements Workable {
+    public void work() { System.out.println("Robot working"); }
+    // Doesn't need to implement eat() or sleep()
+}
+
+// 5. DEPENDENCY INVERSION PRINCIPLE (DIP)
+// Depend on abstractions, not concretions
+
+// BAD: Direct dependency
+class LightBulb {
+    public void turnOn() { System.out.println("LightBulb on"); }
+    public void turnOff() { System.out.println("LightBulb off"); }
+}
+
+class SwitchBad {
+    private LightBulb bulb;
+    
+    public SwitchBad(LightBulb bulb) {
+        this.bulb = bulb; // Depends on concrete class
+    }
+    
+    public void operate() {
+        bulb.turnOn();
+    }
+}
+
+// GOOD: Dependency on abstraction
+interface Switchable {
+    void turnOn();
+    void turnOff();
+}
+
+class LightBulbGood implements Switchable {
+    public void turnOn() { System.out.println("LightBulb on"); }
+    public void turnOff() { System.out.println("LightBulb off"); }
+}
+
+class Fan implements Switchable {
+    public void turnOn() { System.out.println("Fan on"); }
+    public void turnOff() { System.out.println("Fan off"); }
+}
+
+class SwitchGood {
+    private Switchable device;
+    
+    public SwitchGood(Switchable device) {
+        this.device = device; // Depends on abstraction
+    }
+    
+    public void operate() {
+        device.turnOn();
+    }
+}
+
+public class SOLIDDemo {
+    public static void main(String[] args) {
+        System.out.println("SOLID Principles Demonstration");
+        
+        // DIP Example
+        Switchable bulb = new LightBulbGood();
+        SwitchGood switch1 = new SwitchGood(bulb);
+        switch1.operate();
+        
+        Switchable fan = new Fan();
+        SwitchGood switch2 = new SwitchGood(fan);
+        switch2.operate();
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <!-- Design Patterns -->
+                        <div class="advanced-card">
+                            <div class="advanced-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h4>Design Patterns</h4>
+                            <p>Proven solutions to common OOP problems.</p>
+                            <div class="code-preview">
+                                <pre><code class="java">// DESIGN PATTERNS IN JAVA
+
+// 1. SINGLETON PATTERN
+class DatabaseConnection {
+    private static DatabaseConnection instance;
+    private String connectionString;
+    
+    // Private constructor
+    private DatabaseConnection() {
+        this.connectionString = "jdbc:mysql://localhost:3306/mydb";
+        System.out.println("Database connection created");
+    }
+    
+    // Global access point
+    public static DatabaseConnection getInstance() {
+        if (instance == null) {
+            synchronized (DatabaseConnection.class) {
+                if (instance == null) {
+                    instance = new DatabaseConnection();
+                }
+            }
+        }
+        return instance;
+    }
+    
+    public void connect() {
+        System.out.println("Connected to database");
+    }
+    
+    public void executeQuery(String query) {
+        System.out.println("Executing: " + query);
+    }
+}
+
+// 2. FACTORY PATTERN
+interface Notification {
+    void send(String message);
+}
+
+class EmailNotification implements Notification {
+    public void send(String message) {
+        System.out.println("Email: " + message);
+    }
+}
+
+class SMSNotification implements Notification {
+    public void send(String message) {
+        System.out.println("SMS: " + message);
+    }
+}
+
+class PushNotification implements Notification {
+    public void send(String message) {
+        System.out.println("Push: " + message);
+    }
+}
+
+class NotificationFactory {
+    public Notification createNotification(String type) {
+        switch (type.toLowerCase()) {
+            case "email":
+                return new EmailNotification();
+            case "sms":
+                return new SMSNotification();
+            case "push":
+                return new PushNotification();
+            default:
+                throw new IllegalArgumentException("Unknown notification type");
+        }
+    }
+}
+
+// 3. OBSERVER PATTERN
+import java.util.ArrayList;
+import java.util.List;
+
+interface Observer {
+    void update(String message);
+}
+
+interface Subject {
+    void attach(Observer observer);
+    void detach(Observer observer);
+    void notifyObservers();
+}
+
+class NewsAgency implements Subject {
+    private List<Observer> observers = new ArrayList<>();
+    private String news;
+    
+    public void setNews(String news) {
+        this.news = news;
+        notifyObservers();
+    }
+    
+    @Override
+    public void attach(Observer observer) {
+        observers.add(observer);
+    }
+    
+    @Override
+    public void detach(Observer observer) {
+        observers.remove(observer);
+    }
+    
+    @Override
+    public void notifyObservers() {
+        for (Observer observer : observers) {
+            observer.update(news);
+        }
+    }
+}
+
+class NewsChannel implements Observer {
+    private String name;
+    
+    public NewsChannel(String name) {
+        this.name = name;
+    }
+    
+    @Override
+    public void update(String message) {
+        System.out.println(name + " received news: " + message);
+    }
+}
+
+// 4. STRATEGY PATTERN
+interface PaymentStrategy {
+    void pay(double amount);
+}
+
+class CreditCardPayment implements PaymentStrategy {
+    private String cardNumber;
+    
+    public CreditCardPayment(String cardNumber) {
+        this.cardNumber = cardNumber;
+    }
+    
+    @Override
+    public void pay(double amount) {
+        System.out.println("Paid $" + amount + " using Credit Card");
+    }
+}
+
+class PayPalPayment implements PaymentStrategy {
+    private String email;
+    
+    public PayPalPayment(String email) {
+        this.email = email;
+    }
+    
+    @Override
+    public void pay(double amount) {
+        System.out.println("Paid $" + amount + " using PayPal");
+    }
+}
+
+class ShoppingCart {
+    private PaymentStrategy paymentStrategy;
+    
+    public void setPaymentStrategy(PaymentStrategy strategy) {
+        this.paymentStrategy = strategy;
+    }
+    
+    public void checkout(double amount) {
+        paymentStrategy.pay(amount);
+    }
+}
+
+// 5. BUILDER PATTERN
+class Computer {
+    private String CPU;
+    private String RAM;
+    private String storage;
+    private String GPU;
+    
+    private Computer(Builder builder) {
+        this.CPU = builder.CPU;
+        this.RAM = builder.RAM;
+        this.storage = builder.storage;
+        this.GPU = builder.GPU;
+    }
+    
+    public static class Builder {
+        private String CPU;
+        private String RAM;
+        private String storage;
+        private String GPU;
+        
+        public Builder setCPU(String CPU) {
+            this.CPU = CPU;
+            return this;
+        }
+        
+        public Builder setRAM(String RAM) {
+            this.RAM = RAM;
+            return this;
+        }
+        
+        public Builder setStorage(String storage) {
+            this.storage = storage;
+            return this;
+        }
+        
+        public Builder setGPU(String GPU) {
+            this.GPU = GPU;
+            return this;
+        }
+        
+        public Computer build() {
+            return new Computer(this);
+        }
+    }
+}
+
+public class DesignPatternsDemo {
+    public static void main(String[] args) {
+        System.out.println("=== DESIGN PATTERNS ===");
+        
+        // Singleton
+        System.out.println("\n1. SINGLETON PATTERN:");
+        DatabaseConnection db1 = DatabaseConnection.getInstance();
+        DatabaseConnection db2 = DatabaseConnection.getInstance();
+        System.out.println("Same instance? " + (db1 == db2));
+        
+        // Factory
+        System.out.println("\n2. FACTORY PATTERN:");
+        NotificationFactory factory = new NotificationFactory();
+        Notification email = factory.createNotification("email");
+        email.send("Hello via Email");
+        
+        // Observer
+        System.out.println("\n3. OBSERVER PATTERN:");
+        NewsAgency agency = new NewsAgency();
+        NewsChannel channel1 = new NewsChannel("CNN");
+        NewsChannel channel2 = new NewsChannel("BBC");
+        
+        agency.attach(channel1);
+        agency.attach(channel2);
+        agency.setNews("Breaking News: Java 21 Released!");
+        
+        // Strategy
+        System.out.println("\n4. STRATEGY PATTERN:");
+        ShoppingCart cart = new ShoppingCart();
+        cart.setPaymentStrategy(new CreditCardPayment("1234-5678"));
+        cart.checkout(100.50);
+        
+        cart.setPaymentStrategy(new PayPalPayment("user@example.com"));
+        cart.checkout(75.25);
+        
+        // Builder
+        System.out.println("\n5. BUILDER PATTERN:");
+        Computer gamingPC = new Computer.Builder()
+            .setCPU("Intel i9")
+            .setRAM("32GB")
+            .setStorage("2TB SSD")
+            .setGPU("RTX 4090")
+            .build();
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Complete OOP Cheat Sheet -->
+                <div class="cheat-sheet">
+                    <div class="section-header">
+                        <h3><i class="fas fa-file-alt"></i> Complete OOP Cheat Sheet</h3>
+                        <span class="tech-tag">Quick Reference</span>
+                    </div>
+                    
+                    <div class="cheat-grid">
+                        <div class="cheat-card">
+                            <h4><i class="fas fa-key"></i> Access Modifiers</h4>
+                            <ul>
+                                <li><code>private</code> - Same class only</li>
+                                <li><code>default</code> - Same package only</li>
+                                <li><code>protected</code> - Package + Subclasses</li>
+                                <li><code>public</code> - Everywhere</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="cheat-card">
+                            <h4><i class="fas fa-sitemap"></i> Inheritance Types</h4>
+                            <ul>
+                                <li><strong>Single</strong> - Class → Class</li>
+                                <li><strong>Multilevel</strong> - A → B → C</li>
+                                <li><strong>Hierarchical</strong> - One parent, many children</li>
+                                <li><strong>Hybrid</strong> - Via interfaces</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="cheat-card">
+                            <h4><i class="fas fa-random"></i> Polymorphism Types</h4>
+                            <ul>
+                                <li><strong>Compile-time</strong> - Method Overloading</li>
+                                <li><strong>Runtime</strong> - Method Overriding</li>
+                                <li><strong>Interface</strong> - Multiple implementations</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="cheat-card">
+                            <h4><i class="fas fa-cube"></i> OOP Pillars</h4>
+                            <ul>
+                                <li><strong>Encapsulation</strong> - Data hiding</li>
+                                <li><strong>Abstraction</strong> - Hide complexity</li>
+                                <li><strong>Inheritance</strong> - Code reuse</li>
+                                <li><strong>Polymorphism</strong> - Many forms</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="code-preview">
+                        <h5><i class="fas fa-code"></i> Complete Class Example:</h5>
+                        <pre><code class="java">// COMPLETE OOP CLASS EXAMPLE
+package com.example.oop;
+
+import java.util.ArrayList;
+import java.util.List;
+
+// Interface for abstraction
+interface Printable {
+    void printDetails();
+    String getType();
+}
+
+// Abstract class for partial implementation
+abstract class Person implements Printable {
+    // Encapsulation with private fields
+    private String name;
+    private int age;
+    private String id;
+    
+    // Protected for inheritance
+    protected String department;
+    
+    // Constructor for initialization
+    public Person(String name, int age, String id) {
+        this.name = name;
+        this.age = age;
+        this.id = id;
+        this.department = "General";
+    }
+    
+    // Getter methods (Encapsulation)
+    public String getName() { return name; }
+    public int getAge() { return age; }
+    public String getId() { return id; }
+    
+    // Setter methods with validation
+    public void setName(String name) {
+        if (name != null && !name.trim().isEmpty()) {
+            this.name = name;
+        }
+    }
+    
+    // Abstract method (Abstraction)
+    public abstract void performDuty();
+    
+    // Method Overloading (Compile-time Polymorphism)
+    public void displayInfo() {
+        System.out.println("Name: " + name + ", Age: " + age);
+    }
+    
+    public void displayInfo(boolean detailed) {
+        displayInfo();
+        if (detailed) {
+            System.out.println("ID: " + id + ", Department: " + department);
+        }
+    }
+    
+    // Interface method implementation
+    @Override
+    public void printDetails() {
+        displayInfo(true);
+    }
+    
+    @Override
+    public String getType() {
+        return "Person";
+    }
+}
+
+// Concrete class with Inheritance
+class Employee extends Person {
+    private double salary;
+    private String position;
+    
+    // Constructor using super()
+    public Employee(String name, int age, String id, 
+                   double salary, String position) {
+        super(name, age, id); // Call parent constructor
+        this.salary = salary;
+        this.position = position;
+        this.department = "HR"; // Can access protected
+    }
+    
+    // Method Overriding (Runtime Polymorphism)
+    @Override
+    public void performDuty() {
+        System.out.println(getName() + " is working as " + position);
+    }
+    
+    @Override
+    public String getType() {
+        return "Employee";
+    }
+    
+    // Additional methods
+    public void applyRaise(double percentage) {
+        if (percentage > 0) {
+            salary += salary * (percentage / 100);
+            System.out.println("Salary raised by " + percentage + "%");
+        }
+    }
+    
+    // Getter for salary with encapsulation
+    public double getSalary() {
+        return salary;
+    }
+}
+
+// Another concrete class
+class Manager extends Employee {
+    private List<Employee> team;
+    
+    public Manager(String name, int age, String id, 
+                  double salary, String position) {
+        super(name, age, id, salary, position);
+        this.team = new ArrayList<>();
+        this.department = "Management";
+    }
+    
+    @Override
+    public void performDuty() {
+        System.out.println(getName() + " is managing a team");
+        for (Employee emp : team) {
+            System.out.println("  - " + emp.getName());
+        }
+    }
+    
+    @Override
+    public String getType() {
+        return "Manager";
+    }
+    
+    public void addTeamMember(Employee employee) {
+        team.add(employee);
+        System.out.println(employee.getName() + " added to team");
+    }
+}
+
+// Real-world system
+class CompanySystem {
+    public static void main(String[] args) {
+        System.out.println("=== COMPANY MANAGEMENT SYSTEM ===\n");
+        
+        // Creating objects
+        Employee emp1 = new Employee("Alice", 30, "E001", 50000, "Developer");
+        Employee emp2 = new Employee("Bob", 28, "E002", 45000, "Designer");
+        Manager mgr = new Manager("Charlie", 45, "M001", 80000, "Project Manager");
+        
+        // Encapsulation in action
+        System.out.println("Employee 1 Name: " + emp1.getName());
+        emp1.setName("Alice Smith"); // Using setter
+        
+        // Inheritance in action
+        mgr.addTeamMember(emp1);
+        mgr.addTeamMember(emp2);
+        
+        // Polymorphism in action
+        List<Person> people = new ArrayList<>();
+        people.add(emp1);
+        people.add(emp2);
+        people.add(mgr);
+        
+        for (Person person : people) {
+            System.out.println("\n" + person.getType() + ":");
+            person.performDuty(); // Dynamic method dispatch
+            person.printDetails(); // Interface method
+            
+            // Type checking and casting
+            if (person instanceof Employee) {
+                Employee emp = (Employee) person;
+                System.out.println("Salary: $" + emp.getSalary());
+            }
+        }
+        
+        // Method overloading
+        System.out.println("\n=== METHOD OVERLOADING ===");
+        emp1.displayInfo();
+        emp1.displayInfo(true);
+        
+        // Applying business logic
+        System.out.println("\n=== BUSINESS LOGIC ===");
+        emp1.applyRaise(10);
+        System.out.println("New Salary: $" + emp1.getSalary());
+    }
+}</code></pre>
+                    </div>
+                </div>
+
+                <!-- Detailed Comparison Section -->
+                <div class="detailed-comparison">
+                    <div class="comparison-header">
+                        <h3><i class="fas fa-balance-scale"></i> Detailed Concept Comparisons</h3>
+                        <p class="comparison-subtitle">Eliminating confusion for beginners</p>
+                    </div>
+                    
+                    <!-- Polymorphism vs Inheritance -->
+                    <div class="comparison-card detailed">
+                        <div class="comparison-title">
+                            <div class="vs-badge">VS</div>
+                            <h4>Polymorphism <span class="vs-text">vs</span> Inheritance - Complete Breakdown</h4>
+                        </div>
+                        
+                        <div class="comparison-details">
+                            <div class="comparison-row">
+                                <div class="comparison-cell">
+                                    <h5><i class="fas fa-random"></i> POLYMORPHISM</h5>
+                                    <div class="feature-list">
+                                        <div class="feature">
+                                            <strong>Core Purpose:</strong>
+                                            <p>One interface, multiple implementations. Same method behaves differently based on object type.</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Implementation Level:</strong>
+                                            <p>Method level - affects how methods behave</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Types:</strong>
+                                            <p>1. Compile-time (Overloading)<br>2. Runtime (Overriding)</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Keyword Dependency:</strong>
+                                            <p>Uses inheritance but not dependent on it for overloading</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Decision Time:</strong>
+                                            <p>Overloading: Compile-time<br>Overriding: Runtime</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="comparison-cell">
+                                    <h5><i class="fas fa-sitemap"></i> INHERITANCE</h5>
+                                    <div class="feature-list">
+                                        <div class="feature">
+                                            <strong>Core Purpose:</strong>
+                                            <p>Creating new classes from existing ones. Establishing parent-child relationships.</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Implementation Level:</strong>
+                                            <p>Class level - affects class structure</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Types:</strong>
+                                            <p>1. Single<br>2. Multilevel<br>3. Hierarchical<br>4. Hybrid (through interfaces)</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Keyword Dependency:</strong>
+                                            <p>Uses 'extends' keyword for classes</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Decision Time:</strong>
+                                            <p>Always compile-time (relationships defined in code)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="comparison-row">
+                                <div class="comparison-cell">
+                                    <div class="analogy-box">
+                                        <h6><i class="fas fa-bolt"></i> Real Analogy:</h6>
+                                        <p><strong>Smartphone App Store:</strong> Same "install" button works for games, productivity apps, social media apps. Each app installs differently but same button. This is polymorphism.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="comparison-cell">
+                                    <div class="analogy-box">
+                                        <h6><i class="fas fa-bolt"></i> Real Analogy:</h6>
+                                        <p><strong>Vehicle Manufacturing:</strong> Car inherits from Vehicle, SUV inherits from Car. Each level adds features but maintains base structure. This is inheritance.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="common-confusion">
+                                <h6><i class="fas fa-exclamation-triangle"></i> COMMON CONFUSION POINTS:</h6>
+                                <div class="confusion-grid">
+                                    <div class="confusion-point">
+                                        <h6>Myth:</h6>
+                                        <p>"Inheritance automatically gives polymorphism"</p>
+                                        <h6>Truth:</h6>
+                                        <p>Inheritance provides structure for polymorphism but they're separate. You can have inheritance without polymorphism (if no method overriding).</p>
+                                    </div>
+                                    
+                                    <div class="confusion-point">
+                                        <h6>Myth:</h6>
+                                        <p>"Polymorphism only works with inheritance"</p>
+                                        <h6>Truth:</h6>
+                                        <p>Method overloading (compile-time polymorphism) works within same class without inheritance.</p>
+                                    </div>
+                                    
+                                    <div class="confusion-point">
+                                        <h6>Myth:</h6>
+                                        <p>"They're the same concept with different names"</p>
+                                        <h6>Truth:</h6>
+                                        <p>Inheritance is about CODE REUSE and HIERARCHY. Polymorphism is about METHOD BEHAVIOR and FLEXIBILITY.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Abstraction vs Encapsulation -->
+                    <div class="comparison-card detailed">
+                        <div class="comparison-title">
+                            <div class="vs-badge">VS</div>
+                            <h4>Abstraction <span class="vs-text">vs</span> Encapsulation - Complete Breakdown</h4>
+                        </div>
+                        
+                        <div class="comparison-details">
+                            <div class="comparison-row">
+                                <div class="comparison-cell">
+                                    <h5><i class="fas fa-eye-slash"></i> ABSTRACTION</h5>
+                                    <div class="feature-list">
+                                        <div class="feature">
+                                            <strong>Core Purpose:</strong>
+                                            <p>Hiding complex implementation details, showing only essential features.</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Problem Solved:</strong>
+                                            <p>Design-level problem - What to show to user</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Implementation:</strong>
+                                            <p>Abstract classes, Interfaces</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Focus:</strong>
+                                            <p>What the object does (behavior)</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Visibility:</strong>
+                                            <p>External perspective - user view</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="comparison-cell">
+                                    <h5><i class="fas fa-shield-alt"></i> ENCAPSULATION</h5>
+                                    <div class="feature-list">
+                                        <div class="feature">
+                                            <strong>Core Purpose:</strong>
+                                            <p>Wrapping data and methods together, restricting direct access.</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Problem Solved:</strong>
+                                            <p>Implementation-level problem - How to protect data</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Implementation:</strong>
+                                            <p>Private fields, Getter/Setter methods</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Focus:</strong>
+                                            <p>How the object secures data</p>
+                                        </div>
+                                        <div class="feature">
+                                            <strong>Visibility:</strong>
+                                            <p>Internal perspective - developer view</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="comparison-row">
+                                <div class="comparison-cell">
+                                    <div class="analogy-box">
+                                        <h6><i class="fas fa-bolt"></i> Real Analogy:</h6>
+                                        <p><strong>Car Dashboard:</strong> Shows speed, fuel level (what you need). Hides engine temperature sensors, transmission details (abstraction).</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="comparison-cell">
+                                    <div class="analogy-box">
+                                        <h6><i class="fas fa-bolt"></i> Real Analogy:</h6>
+                                        <p><strong>Bank Vault:</strong> Money wrapped inside (data). Security guards, locks, access controls (methods). Can't access directly (encapsulation).</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="common-confusion">
+                                <h6><i class="fas fa-exclamation-triangle"></i> COMMON CONFUSION POINTS:</h6>
+                                <div class="confusion-grid">
+                                    <div class="confusion-point">
+                                        <h6>Myth:</h6>
+                                        <p>"They're interchangeable terms"</p>
+                                        <h6>Truth:</h6>
+                                        <p>Abstraction = Hiding details, Encapsulation = Bundling + Protecting. Different purposes.</p>
+                                    </div>
+                                    
+                                    <div class="confusion-point">
+                                        <h6>Myth:</h6>
+                                        <p>"Abstraction is just simplified encapsulation"</p>
+                                        <h6>Truth:</h6>
+                                        <p>Abstraction solves WHAT problem, Encapsulation solves HOW problem. Different levels.</p>
+                                    </div>
+                                    
+                                    <div class="confusion-point">
+                                        <h6>Myth:</h6>
+                                        <p>"You can have one without the other"</p>
+                                        <h6>Truth:</h6>
+                                        <p>Good OOP design uses both together but they address different concerns.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Code Examples Modal -->
+    <div class="modal-overlay" id="codeExamplesModal">
+        <div class="cyber-modal">
+            <div class="modal-header">
+                <h3><i class="fas fa-laptop-code"></i> 78 Essential OOP Programming Problems</h3>
+                <p>39 Built-in solutions + 39 Manual implementations (no built-in methods)</p>
+                <button class="modal-close" id="closeCodeModal">&times;</button>
+            </div>
+            
+            <div class="modal-content">
+                <div class="filter-buttons" style="margin-bottom: 1rem; padding: 0 1rem;">
+                    <button class="cyber-btn small filter-btn active" data-filter="all">All Problems</button>
+                    <button class="cyber-btn small filter-btn" data-filter="builtin">Built-in Methods</button>
+                    <button class="cyber-btn small filter-btn" data-filter="manual">Manual Only</button>
+                </div>
+                
+                <div class="problems-container" id="problemsContainer">
+                    <!-- Problems loaded dynamically -->
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <div class="progress-info">
+                    <span id="progressText">Showing 0 of 78 problems</span>
+                </div>
+                <button class="cyber-btn" id="exportAllBtn">
+                    <i class="fas fa-download"></i> Export All
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Java Interview Modal -->
+    <div class="modal-overlay" id="javaInterviewModal">
+        <div class="cyber-modal">
+            <div class="modal-header">
+                <h3><i class="fas fa-comments"></i> 50 Essential Java Interview Questions</h3>
+                <p>Complete answers with practical examples</p>
+                <button class="modal-close" id="closeInterviewModal">&times;</button>
+            </div>
+            
+            <div class="modal-content">
+                <div class="interview-container" id="questionsContainer">
+                    <!-- Questions loaded dynamically -->
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button class="cyber-btn" id="quizModeBtn">
+                    <i class="fas fa-question-circle"></i> Quiz Mode
+                </button>
+                <button class="cyber-btn secondary" id="markAllReviewed">
+                    <i class="fas fa-check-double"></i> Mark All Reviewed
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="cyber-footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <div class="hologram-logo small">
+                    <div class="hologram-circle"></div>
+                    <div class="hologram-text">OOP</div>
+                </div>
+                <p>Complete OOP Learning Platform</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-discord"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Learning Path</h4>
+                <ul>
+                    <li><a href="#"><i class="fas fa-arrow-right"></i> 1. Encapsulation</a></li>
+                    <li><a href="#"><i class="fas fa-arrow-right"></i> 2. Abstraction</a></li>
+                    <li><a href="#"><i class="fas fa-arrow-right"></i> 3. Inheritance</a></li>
+                    <li><a href="#"><i class="fas fa-arrow-right"></i> 4. Polymorphism</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <div class="resource-tags">
+                    <span class="tech-tag">78 Problems</span>
+                    <span class="tech-tag">50 Q&A</span>
+                    <span class="tech-tag">Real Examples</span>
+                    <span class="tech-tag">Step-by-Step</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 OOP Master. Complete OOP Learning Guide | v3.0</p>
+            <div class="footer-stats">
+                <span><i class="fas fa-brain"></i> 4 OOP Pillars Mastered</span>
+                <span><i class="fas fa-code"></i> 128 Code Examples</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+    <script src="oop.js"></script>
+</body>
+</html>
